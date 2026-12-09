@@ -1,20 +1,20 @@
 {
-  "name": "wget",
-  "package": "wget",
-  "version": "1.0.0",
-  "title": "مكتبة wget — مكتبة wget للغة APL للغة APL",
-  "description": "مكتبة wget للغة APL. كلمات عربية للغة APL تلف حزمة wget.",
-  "entry": "wget_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wget"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wget"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wget"
+ "name": "wget",
+ "package": "wget",
+ "version": "1.0.0",
+ "title": "مكتبة wget للغة APL",
+ "description": "مكتبة wget للغة APL. كلمات عربية للغة APL تلف حزمة wget.",
+ "entry": "wget_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wget"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wget"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wget"
 }
