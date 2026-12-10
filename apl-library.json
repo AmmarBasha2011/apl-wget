@@ -3,7 +3,7 @@
  "package": "wget",
  "version": "1.0.0",
  "title": "مكتبة wget للغة APL",
- "description": "مكتبة wget للغة APL. كلمات عربية للغة APL تلف حزمة wget.",
+ "description": "تنزيل الملفات من الروابط ببايثون خالص بأسماء عربية: الأشرطة والتنزيل.",
  "entry": "wget_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
